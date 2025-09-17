@@ -1,0 +1,13 @@
+# Core DL stack (choose CUDA / CPU torch build that matches your environment)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Detectors
+ultralytics>=8.2.0     # loads YOLOv8/YOLO11 .pt and provides a modern API
+# fallback (auto-used in code) pulls YOLOv5 via torch.hub if needed
+
+# CV / math
+opencv-python>=4.8.0.74
+numpy>=1.23.5
+scipy>=1.10.0
+tqdm>=4.66.0
